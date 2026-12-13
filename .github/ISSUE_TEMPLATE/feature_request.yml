@@ -1,0 +1,11 @@
+name: Suggest an idea
+description: A tool or an improvement you would like in Gloxless
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would help you, and when would you use it?
+    validations:
+      required: true
