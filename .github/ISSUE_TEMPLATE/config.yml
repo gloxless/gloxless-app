@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, subscriptions and refunds
+    url: https://gloxless.com/#contact
+    about: Write to support@gloxless.com - Gloxless Pro is managed in Google Play (Payments & subscriptions).
+  - name: Security problem (private)
+    url: https://gloxless.com/security.html
+    about: Please do not report security problems in public - email support@gloxless.com with the subject "Gloxless security".
